@@ -1,0 +1,40 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "WORTH_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "worth_pro_unlock_id",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited net-worth snapshots, the full trend chart, category breakdowns, snapshot-to-snapshot deltas and CSV export. One-time purchase.",
+          "displayName" : "Worth Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "worth_pro_unlock",
+      "referenceName" : "Worth Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
